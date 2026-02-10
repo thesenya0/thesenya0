@@ -2,5 +2,6 @@ hi, i'm thesenya0
 
 ![](https://komarev.com/ghpvc/?username=thesenya0)
 
-my project:
+мой основной проект:
+
 [Kitty](https://kittymc.fun/)
